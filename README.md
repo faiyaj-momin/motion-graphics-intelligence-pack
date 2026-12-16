@@ -1,27 +1,31 @@
-# Motion Graphics Design System
-Reusable Antigravity skill for consistent, information-first motion graphics UI.
+# Professional Motion Graphics Intelligence Pack
 
-Install by copying `.agents/skills/motion-graphics-design-system/` into your project. The skill contains a `SKILL.md`, design references, quality checklist and reusable templates.
+Reusable Antigravity agents, skills and design references for Hindi-led, English-technical engineering documentaries.
 
-Workflow: understand the narration → complete scene brief → design a still frame → build editable graphics → animate to explain → review continuity and accuracy.
+## Install into an existing video project
 
-## Professional skill architecture
+Clone this repository separately, then run the installer. It copies only runtime files and does not copy maintainer reports or GitHub setup documentation:
 
-The repository includes a master design skill plus focused external supporting skills.
-Installed skill inventory and source attribution are documented in `SKILL-REGISTRY.md`.
-Architecture and workflow rules are documented in `MOTION-DESIGN-ARCHITECTURE.md`.
+```powershell
+git clone https://github.com/faiyaj-momin/motion-graphics-intelligence-pack.git
+Set-Location .\motion-graphics-intelligence-pack
+.\install-pack.ps1 -TargetPath "D:\path\to\your-video-project"
+```
 
-## Professional Intelligence Pack
+The installer adds `.agents/agents/`, `.agents/skills/`, `motion-graphics-intelligence/` and `AGENTS.md`. Existing same-path files are skipped, not overwritten.
 
-The complete Hindi/English documentary production pack is documented under [`motion-graphics-intelligence/`](motion-graphics-intelligence/).
+## Start a scene
 
-- [Architecture report](ARCHITECTURE-REPORT.md)
-- [Agent registry](AGENT-REGISTRY.md)
-- [Custom skill registry](CUSTOM-SKILL-REGISTRY.md)
-- [Design system documentation](DESIGN-SYSTEM-DOCUMENTATION.md)
-- [Component inventory](COMPONENT-INVENTORY.md)
-- [Installation and usage](INSTALLATION-AND-USAGE.md)
+1. Use the Motion Art Director and the scene brief.
+2. Approve the static design.
+3. Implement editable graphics and animation.
+4. Run the Motion Quality Auditor before delivery.
 
-## GitHub template repository
+## Pack contents
 
-This workspace is prepared for `faiyaj-momin/motion-graphics-intelligence-pack`. See [GitHub Template Setup](GITHUB-TEMPLATE-SETUP.md) for creating the remote, pushing the local `main` branch and enabling GitHub's **Template repository** setting. The remote repository has not yet been created or pushed from this environment.
+- Agents and skills: `.agents/`
+- Master design system, styles, components, templates and demo: `motion-graphics-intelligence/`
+- Maintainer docs and installation/licence registries: `docs/`
+- Selective installer: `install-pack.ps1`
+
+See [pack documentation](docs/README.md) for registry and maintainer references. The UPI sample is in `motion-graphics-intelligence/examples/sample-documentary/`.

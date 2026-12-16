@@ -8,7 +8,7 @@ No package installations or unknown setup scripts were executed.
 
 ## Audit
 
-- Existing [AGENTS.md](AGENTS.md) was absent.
+- Existing [AGENTS.md](../AGENTS.md) was absent.
 - `.agents/agents/` was absent.
 - Existing custom skill: `.agents/skills/motion-graphics-design-system/`
 - Existing UI components and design-token implementation files were not present in the repository.

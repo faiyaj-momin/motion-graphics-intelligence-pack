@@ -7,7 +7,15 @@ Antigravity-compatible agent and skill files use:
 - `.agents/agents/*.md`
 - `.agents/skills/*/SKILL.md`
 
-No install script or package is required for the documentation system.
+To install into an existing project without bringing maintainer `.md` files, clone the pack separately and run:
+
+```powershell
+.\install-pack.ps1 -TargetPath "D:\path\to\your-video-project"
+```
+
+The installer copies only `.agents/agents/`, eligible `.agents/skills/`, `motion-graphics-intelligence/` and `AGENTS.md`. Existing files are skipped, never overwritten. The target directory must already exist. Remotion upstream skill folders are skipped pending licence confirmation.
+
+No package dependency is required for the documentation system.
 
 ## Start a scene
 
