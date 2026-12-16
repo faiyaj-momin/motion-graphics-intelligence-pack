@@ -13,7 +13,13 @@ To install into an existing project without bringing maintainer `.md` files, clo
 .\install-pack.ps1 -TargetPath "D:\path\to\your-video-project"
 ```
 
-The installer copies only `.agents/agents/`, eligible `.agents/skills/`, `motion-graphics-intelligence/` and `AGENTS.md`. Existing files are skipped, never overwritten. The target directory must already exist. Remotion upstream skill folders are skipped pending licence confirmation.
+On Bash (Windows Git Bash/WSL, macOS or Linux), use:
+
+```bash
+bash ./install-pack.sh "/absolute/path/to/existing-video-project"
+```
+
+The installers copy only `.agents/agents/`, eligible `.agents/skills/`, `motion-graphics-intelligence/` and `AGENTS.md`. Existing files are skipped, never overwritten. The target directory must already exist. Remotion upstream skill folders are skipped pending licence confirmation. See `GITHUB-TEMPLATE-SETUP.md` for platform-specific clone examples.
 
 No package dependency is required for the documentation system.
 

@@ -16,4 +16,4 @@ These are maintainer reports, registries and setup notes for the master pack. Th
 | `SKILL-INSTALLATION-REPORT.md` | External skill review and installation history |
 | `SKILL-REGISTRY.md` | Sources, versions and licences |
 
-Use `install-pack.ps1` to copy only the runtime files into an existing video project. This `docs/` folder and other root maintenance reports are not copied.
+Use `install-pack.ps1` (PowerShell) or `install-pack.sh` (Bash) to copy only runtime files into an existing video project. This `docs/` folder and other root maintenance reports are not copied.

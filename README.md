@@ -13,6 +13,7 @@ Set-Location .\motion-graphics-intelligence-pack
 ```
 
 The installer adds `.agents/agents/`, `.agents/skills/`, `motion-graphics-intelligence/` and `AGENTS.md`. Existing same-path files are skipped, not overwritten.
+For Windows Git Bash/WSL, macOS or Linux, use [`install-pack.sh`](install-pack.sh). Full commands for each platform are in the [clone and install guide](docs/GITHUB-TEMPLATE-SETUP.md).
 
 ## Start a scene
 
@@ -26,6 +27,6 @@ The installer adds `.agents/agents/`, `.agents/skills/`, `motion-graphics-intell
 - Agents and skills: `.agents/`
 - Master design system, styles, components, templates and demo: `motion-graphics-intelligence/`
 - Maintainer docs and installation/licence registries: `docs/`
-- Selective installer: `install-pack.ps1`
+- Selective installers: `install-pack.ps1` (PowerShell) and `install-pack.sh` (Bash)
 
 See [pack documentation](docs/README.md) for registry and maintainer references. The UPI sample is in `motion-graphics-intelligence/examples/sample-documentary/`.
