@@ -1,0 +1,30 @@
+# Dependencies and local environment
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Generated media and render output
+renders/
+render/
+dist/
+build/
+*.mp4
+*.mov
+*.webm
+*.gif
+*.wav
+*.mp3
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Remotion upstream skill files have no confirmed standalone redistribution licence.
+# Install them separately from the official source after reviewing its terms.
+.agents/skills/remotion-best-practices/
+.agents/skills/remotion-markup/
+.agents/skills/remotion-maps/
+.agents/skills/remotion-render/
+.agents/skills/remotion-interactivity/
